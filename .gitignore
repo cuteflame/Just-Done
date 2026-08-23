@@ -1,0 +1,11 @@
+# build artifacts
+build/
+AppIcon.icns
+AppIcon.iconset/
+
+# generated master icon (recreated by ./make-icon.sh)
+AppIcon.png
+
+# macOS
+.DS_Store
+*.swp
